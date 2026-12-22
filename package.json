@@ -12,11 +12,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jiezeng2004-design/dsh-requirements-alignment.git"
+    "url": "git+https://github.com/yistar04/dsh-requirements-alignment.git"
   },
-  "homepage": "https://github.com/jiezeng2004-design/dsh-requirements-alignment#readme",
+  "homepage": "https://github.com/yistar04/dsh-requirements-alignment#readme",
   "bugs": {
-    "url": "https://github.com/jiezeng2004-design/dsh-requirements-alignment/issues"
+    "url": "https://github.com/yistar04/dsh-requirements-alignment/issues"
   },
   "packageManager": "pnpm@11.19.0",
   "engines": {

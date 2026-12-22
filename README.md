@@ -240,7 +240,7 @@ The implementation is designed around:
 
 ## Contributing
 
-Found a bug or have an idea? Open an [Issue](https://github.com/jiezeng2004-design/dsh-requirements-alignment/issues). Pull requests are welcome.
+Found a bug or have an idea? Open an [Issue](https://github.com/yistar04/dsh-requirements-alignment/issues). Pull requests are welcome.
 
 ## License
 
