@@ -1,17 +1,17 @@
-# DSH compatibility check — 2026-12-17
+# DSH compatibility check — 2026-12-22
 
 ## Release: 0.6.0
 
-Target: **npm latest `0.3.0-rc.2`** (published 2026-12-14). Registry recheck on
-2026-12-15/17 returned `latest=0.3.0-rc.2`, `next=0.3.0-rc.2`, and
+Target: **npm latest `0.3.0-rc.4`** (published 2026-12-17). Registry recheck on
+2026-12-22 returned `latest=0.3.0-rc.4`, `next=0.3.0-rc.4`, and
 `alpha=0.3.0-alpha.1`. All DSH peer and development contracts are pinned to the
-audited `0.3.0-rc.2` host family, with `@deepseek-ai/cordis ~4.2.0` (dev `4.2.1`),
-`@deepseek-ai/schemastery ~3.20.0` (dev `3.20.1`), `@deepseek-ai/cosmokit ~1.10.0`
+audited `0.3.0-rc.4` host family, with `@deepseek-ai/cordis ~4.2.1` (dev `4.2.1`),
+`@deepseek-ai/schemastery ~3.20.1` (dev `3.20.1`), `@deepseek-ai/cosmokit ~1.10.1`
 (dev `1.10.1`), `zod 4.6.6`, and Node `^24.22.3 || >=26.13.1`.
 
 - Both TypeScript checks, ESLint, build, and **234/234** applicable tests pass.
 - `pnpm peers check` reports no development-graph issues.
-- `pnpm check` includes real `0.3.0-rc.2` host services (`SessionStore`,
+- `pnpm check` includes real `0.3.0-rc.4` host services (`SessionStore`,
   `PersistedSessionDataService`, `SessionProjectionRegistry`, `ToolRuntime` +
   `NativeToolRegistry`, `AgentLoop`, `UserQuestions`, `CommandRuntime`,
   `SystemPrompt`, `SettingsForms`, `storage-domain` JSON, and JSONL
@@ -20,7 +20,7 @@ audited `0.3.0-rc.2` host family, with `@deepseek-ai/cordis ~4.2.0` (dev `4.2.1`
   sidecar/JSONL reload, and fail-closed migration. Its `SettingsForms` service
   is real, while profile I/O in that integration fixture is simulated explicitly.
 - Separate **packed CLI/Web acceptance passed** against shipped
-  `@deepseek-ai/dsh@0.3.0-rc.2` (`dsh plugin --profile web add <tarball>`):
+  `@deepseek-ai/dsh@0.3.0-rc.4` (`dsh plugin --profile web add <tarball>`):
   disposable profile installation, token-to-cookie login, root HTTP 200,
   missing-session validation 400, native shared-mode write (`manual`),
   `cordis.patch.yml` persistence, restart, and native reset to profile
@@ -30,7 +30,7 @@ audited `0.3.0-rc.2` host family, with `@deepseek-ai/cordis ~4.2.0` (dev `4.2.1`
   (`ubuntu-latest` + `windows-latest` on Node 24) must still pass on the exact
   PR/release commit before publication.
 
-Contract fixes for DSH `0.3.0-rc.2`:
+Contract fixes for DSH `0.3.0-rc.4`:
 
 - **Web capsule active session (`src/client/index.js`)**: DSH `0.3.0` replaced
   `SessionListState.current` with `byId[*].retainedBy.mainView > 0`. The

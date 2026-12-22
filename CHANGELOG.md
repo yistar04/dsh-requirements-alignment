@@ -2,10 +2,10 @@
 
 All notable changes to this project are documented here.
 
-## 0.6.0 - DSH 0.3.0-rc.2 compatibility
+## 0.6.0 - DSH 0.3.0-rc.4 compatibility
 
-- Target the audited **DSH `0.3.0-rc.2`** host family (`@deepseek-ai/cordis ~4.2.0`,
-  `@deepseek-ai/schemastery ~3.20.0`, `@deepseek-ai/cosmokit ~1.10.0`, `zod 4.6.6`,
+- Target the audited **DSH `0.3.0-rc.4`** host family (`@deepseek-ai/cordis ~4.2.1`,
+  `@deepseek-ai/schemastery ~3.20.1`, `@deepseek-ai/cosmokit ~1.10.1`, `zod 4.6.6`,
   and Node `^24.22.3 || >=26.13.1`).
 - Fix the Web floating `AlignmentCapsule` (`src/client/index.js`) active-session
   selection for DSH 0.3.0's `SessionListState.byId[*].retainedBy.mainView`

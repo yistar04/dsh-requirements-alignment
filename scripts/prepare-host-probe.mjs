@@ -1,5 +1,5 @@
 // Install a disposable, exact registry host graph; never changes global DSH.
-// Usage: node scripts/prepare-host-probe.mjs 0.3.0-rc.2
+// Usage: node scripts/prepare-host-probe.mjs 0.3.0-rc.4
 import { mkdtemp, cp, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -7,8 +7,8 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 
 const version = process.argv[2];
-if (version !== '0.3.0-rc.2') {
-    throw new Error('This release targets the exact audited host 0.3.0-rc.2');
+if (version !== '0.3.0-rc.4') {
+    throw new Error('This release targets the exact audited host 0.3.0-rc.4');
 }
 const source = fileURLToPath(new URL('../', import.meta.url));
 const root = await mkdtemp(join(tmpdir(), `alignment-${version}-`));

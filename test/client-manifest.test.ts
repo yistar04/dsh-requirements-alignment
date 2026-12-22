@@ -73,7 +73,7 @@ test('client manifest: browser service injection keeps slots and locale in sourc
 });
 
 test('latest client declarations expose the capsule root slot and session selector', () => {
-    const expectedHost = process.env.DSH_NEXT_VERSION ?? '0.3.0-rc.2';
+    const expectedHost = process.env.DSH_NEXT_VERSION ?? '0.3.0-rc.4';
     function declaration(name: string): string {
         const path = require.resolve(name + '/package.json');
         const pkg = JSON.parse(readFileSync(path, 'utf8'));

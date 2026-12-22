@@ -8,7 +8,7 @@
 
 **You decide the direction. The agent decides the engineering.**
 
-Current release: **v0.6.0**, targeting DeepSeek Harness **0.3.0-rc.2**. Requires Node.js **^24.22.3 || >=26.13.1**. See the [compatibility report](docs/DSH-COMPATIBILITY.md) for verified behavior and limits.
+Current release: **v0.6.0**, targeting DeepSeek Harness **0.3.0-rc.4**. Requires Node.js **^24.22.3 || >=26.13.1**. See the [compatibility report](docs/DSH-COMPATIBILITY.md) for verified behavior and limits.
 
 ## The problem
 

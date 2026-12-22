@@ -28,7 +28,7 @@ import { apply as scriptedAnswers } from '../src/scripted-provider.ts';
 const root = await mkdtemp(join(tmpdir(), 'alignment-modern-host-'));
 const require = createRequire(import.meta.url);
 const host = JSON.parse(await readFile(require.resolve('@deepseek-ai/dsh-session/package.json'), 'utf8')).version;
-assert.equal(host, '0.3.0-rc.2', 'Acceptance requires the exact audited host version');
+assert.equal(host, '0.3.0-rc.4', 'Acceptance requires the exact audited host version');
 let savedSession;
 const ctx = new Context();
 try {
