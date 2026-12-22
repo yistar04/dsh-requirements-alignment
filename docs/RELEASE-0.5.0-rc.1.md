@@ -29,4 +29,4 @@ and external-model completion were not verified for this RC. The 15 historical
 storage fixtures use retired host APIs and are excluded from the current test
 count; modern persistence and migration refusal were checked separately.
 
-Found a bug or have an idea? Open an [Issue](https://github.com/jiezeng2004-design/dsh-requirements-alignment/issues). Pull requests are welcome.
+Found a bug or have an idea? Open an [Issue](https://github.com/yistar04/dsh-requirements-alignment/issues). Pull requests are welcome.
